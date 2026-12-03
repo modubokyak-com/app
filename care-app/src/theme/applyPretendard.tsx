@@ -1,5 +1,5 @@
 import React from "react";
-import { StyleSheet, Text, TextInput } from "react-native";
+import { Platform, StyleSheet, Text, TextInput } from "react-native";
 import { fontFamilyForWeight } from "./fonts";
 
 // 앱 전체 글꼴을 Pretendard로 바꾼다.
@@ -32,8 +32,11 @@ export function applyPretendard(): void {
 
       // 굵기별로 파일이 따로이므로 fontWeight는 넘기지 않는다.
       // 남겨 두면 iOS가 그 위에 가짜 굵게를 한 번 더 씌워 뭉개진다.
+      const merged = [style, { fontFamily, fontWeight: undefined }];
+      // 웹(react-native-web)에서는 render가 이미 DOM 요소를 돌려주므로 style 배열을 그대로
+      // 넘기면 react-dom이 터진다. 웹에서만 객체로 합쳐 넘긴다(네이티브 경로는 그대로).
       return React.cloneElement(el as any, {
-        style: [style, { fontFamily, fontWeight: undefined }],
+        style: Platform.OS === "web" ? StyleSheet.flatten(merged) : merged,
       });
     };
   }
