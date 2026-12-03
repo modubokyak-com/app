@@ -1,0 +1,11 @@
+{
+  "checkedDate": "2026-11-15",
+  "sourceScope": "local working tree with pre-existing uncommitted changes",
+  "submittedBuildSourceCommit": null,
+  "tests": { "command": "npm test -- --runInBand --silent", "exitCode": 0, "passedSuites": 53, "passedTests": 504 },
+  "typecheck": { "command": "npx tsc --noEmit", "exitCode": 0 },
+  "appStore": { "checkedAt": "2026-11-15T14:34:22.749Z", "readOnly": true, "version": "1.1.0", "buildNumber": "2", "buildProcessingState": "VALID", "versionState": "REJECTED", "releaseType": "MANUAL" },
+  "screenshots": { "source": "Existing App Store Connect screenshot asset", "newDeviceTest": false, "selected": ["images/quick-check.png"] },
+  "notRunThisSession": ["live server label check", "device acceptance tests", "build", "upload", "OTA update", "review submission", "release"],
+  "metricsNotEstablished": ["active users", "adherence improvement", "clinical accuracy", "latency improvement"]
+}

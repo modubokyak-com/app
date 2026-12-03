@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-10-30T09:57:56.950Z",
+  "ascAppId": "6828423179",
+  "readOnlyStoreAccess": true,
+  "appReviewSubmitted": false,
+  "published": false,
+  "versions": [
+    {
+      "id": "552eed1d-be44-4ef9-b440-5a2c23b20f12",
+      "versionString": "1.1.0",
+      "appStoreState": "PREPARE_FOR_SUBMISSION",
+      "releaseType": "MANUAL"
+    }
+  ],
+  "versionId": "552eed1d-be44-4ef9-b440-5a2c23b20f12",
+  "connectedBuild": {
+    "id": "31fc2876-e970-4bcf-a024-59a89b7377d1",
+    "version": "1",
+    "expired": false,
+    "processingState": "VALID"
+  },
+  "review": {
+    "requiredDemoLogin": true,
+    "contactNamePresent": true,
+    "contactPhonePresent": true,
+    "contactEmailPresent": true,
+    "demoCredentialsPresent": true,
+    "backendLoginVerified": true,
+    "actualDeviceLoginVerified": false,
+    "loginHttpStatus": 200,
+    "patientReadHttpStatus": 200,
+    "patientProfilePresent": true,
+    "serverConsentPresent": true,
+    "testSessionSignedOut": true
+  },
+  "screenshots": [
+    {
+      "locale": "ko",
+      "sets": []
+    }
+  ]
+}

@@ -39,3 +39,12 @@ key.txt
 # 빌드 산출물 — GitHub 100MB 제한에 걸린다
 *.apk
 *.aab
+
+# Signing credentials and local release artifacts must stay off GitHub.
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.ipa
+credentials.json

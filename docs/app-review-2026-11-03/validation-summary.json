@@ -1,0 +1,13 @@
+﻿{
+    "checkedAt":  "2026-11-03T01:17:23.3607389Z",
+    "jestSuites":  53,
+    "jestPassed":  504,
+    "jestFailed":  0,
+    "typecheckExit":  0,
+    "serverCheckExit":  1,
+    "notesUtf8BytesCRLF":  3932,
+    "notesWithin4000":  true,
+    "reviewerAccountTouched":  false,
+    "deploymentPerformed":  false,
+    "reviewSubmitted":  false
+}

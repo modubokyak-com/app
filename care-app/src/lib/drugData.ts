@@ -2,6 +2,7 @@ import Constants from "expo-constants";
 import { supabase } from "./supabase";
 import { Rule } from "./interactions";
 import { cachedIngredients, getIngredientCache, setIngredients } from "./medStore";
+import { requestHealthTransferConsent } from "./healthTransferConsent";
 
 // 의약품 참조 데이터 조회 (supabase/migrate-drug-data.sql 의 테이블들).
 //
@@ -85,6 +86,7 @@ export async function searchProducts(q: string, limit = 20): Promise<Ready<Produ
 // 약 상세 설명(D-02) — 서버에 없는 약은 AI에게 물어 짧게 받아온다.
 // 엣지 함수에 ?op=druginfo 가 배포돼 있어야 동작한다. 없으면 null.
 export async function fetchDrugInfo(name: string): Promise<string | null> {
+  if (!(await requestHealthTransferConsent("drug-info"))) return null;
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 12000);
@@ -99,11 +101,14 @@ export async function fetchDrugInfo(name: string): Promise<string | null> {
     } finally {
       clearTimeout(timer);
     }
-    if (!res.ok) return null;
+    if (!res.ok) throw new Error("약 설명을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.");
     const j = (await res.json().catch(() => null)) as { content?: unknown } | null;
     const c = j?.content;
-    return typeof c === "string" && c.trim() ? c.trim() : null;
-  } catch {
-    return null;
+    if (typeof c !== "string" || !c.trim()) throw new Error("약 설명이 비어 있어요. 다시 시도해 주세요.");
+    return c.trim();
+  } catch (error) {
+    throw new Error(error instanceof Error && error.name !== "AbortError"
+      ? error.message
+      : "약 설명을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.");
   }
 }

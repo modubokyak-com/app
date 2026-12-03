@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-10-30T04:50:45.893Z",
+  "owner": "hey9991s-team",
+  "slug": "goodday",
+  "projectId": "9a2d6e1c-8def-4482-a528-a843f9271eb0",
+  "bundle": "com.ahnpharm.modubokyak",
+  "team": "8C8C8SZG55",
+  "ascAppId": "6828423179",
+  "signingSource": "local",
+  "certificateSerial": "4767A3A15D44957F6CFD4B50D047314C",
+  "certificateSubject": "UID=8C8C8SZG55\nCN=iPhone Distribution: AhnPharm Inc. (8C8C8SZG55)\nOU=8C8C8SZG55\nO=AhnPharm Inc.\nC=US",
+  "profileUUID": "d173bb85-7d80-4bb8-a71f-623af077dca9",
+  "profileApplicationIdentifier": "8C8C8SZG55.com.ahnpharm.modubokyak",
+  "privateKeyMatchesCertificate": true,
+  "existingRemoteProjectPreserved": true
+}

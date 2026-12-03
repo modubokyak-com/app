@@ -1,15 +1,15 @@
 {
   "expo": {
     "name": "모두의 복약",
-    "slug": "care-app",
-    "owner": "shawn777",
+    "slug": "goodday",
+    "owner": "hey9991s-team",
     "scheme": "modubokyak",
     "version": "1.1.0",
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/248ad789-5d52-4843-a401-20c7a22afc9e"
+      "url": "https://u.expo.dev/9a2d6e1c-8def-4482-a528-a843f9271eb0"
     },
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,10 +24,11 @@
       "backgroundColor": "#F4F7FB"
     },
     "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.modoobokyak.app",
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ahnpharm.modubokyak",
+      "appleTeamId": "8C8C8SZG55",
       "usesAppleSignIn": true,
-      "buildNumber": "43",
+      "buildNumber": "2",
       "bitcode": false,
       "infoPlist": {
         "NSCameraUsageDescription": "약 봉투를 촬영해 복약 정보를 자동으로 등록하기 위해 카메라를 사용합니다.",
@@ -103,7 +104,7 @@
       "supabaseAnonKey": "sb_publishable_IxiFvJXOgllELr1E69-u-Q_34H6Oz8a",
       "openaiApiKey": "",
       "eas": {
-        "projectId": "248ad789-5d52-4843-a401-20c7a22afc9e"
+        "projectId": "9a2d6e1c-8def-4482-a528-a843f9271eb0"
       },
       "kakaoRestKey": "c607f25720afc2405b4c885b5800f10f"
     }

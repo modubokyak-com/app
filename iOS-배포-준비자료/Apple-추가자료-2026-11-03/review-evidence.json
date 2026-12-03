@@ -1,0 +1,1005 @@
+{
+  "checkedAt": "2026-11-03T01:06:30.292Z",
+  "readOnly": true,
+  "reviewerAccountTouched": false,
+  "asc": {
+    "appId": "6828423179",
+    "bundle": "com.ahnpharm.modubokyak",
+    "sku": "MODUBOKYAK-IOS-001",
+    "version": "1.1.0",
+    "state": "REJECTED",
+    "connectedBuild": {
+      "id": "4734fc60-fc6c-4946-88f8-673ed08f8fd4",
+      "number": "2",
+      "processingState": "VALID"
+    },
+    "reviewCredentialsPresent": true,
+    "reviewContactPresent": true
+  },
+  "identity": {
+    "easBuildId": "924bfca3-8b89-40ba-b3ff-eb5994ceeac7",
+    "recordedGitHash": "210a479c2430664fa562e2e1f7ea9becbf616882",
+    "currentHead": "210a479c2430664fa562e2e1f7ea9becbf616882",
+    "currentTagsAtHead": [],
+    "fingerprint": "b2fb6a5409352da5984256552a266e681e61378d",
+    "exactSubmittedSourceCommitVerified": false,
+    "limitation": "EAS records a base commit; uncommitted build-time changes were present and no complete immutable source snapshot has been verified.",
+    "ipaSha256": "B670BBB84F2F21EDB930F974BFAF7BB786A7F480EAABE7372ABC822E131566D1"
+  },
+  "binary": {
+    "bundle": "com.ahnpharm.modubokyak",
+    "version": "1.1.0",
+    "build": "2",
+    "deviceFamily": [
+      1
+    ],
+    "minOS": "15.1",
+    "localizations": [],
+    "developmentRegion": "en",
+    "updatesEnabled": true,
+    "updateCheck": "ALWAYS",
+    "runtimeVersion": "1.1.0",
+    "updateChannel": "production-ahnpharm",
+    "jsSha256": "162E5702D8A9218254551494EA0788C4C64639B149D603C7956C24798536C45D",
+    "embeddedStringPresence": {
+      "drug-info": true,
+      "photo-ocr": true,
+      "AI 약 설명 보기": true,
+      "약 이름의 AI 전송 동의": true,
+      "delete_my_account": true,
+      "quick_check_v1": true,
+      "dur_product_ingredient": true,
+      "drug_product": true,
+      "modubokyak.vercel.app/kakao-callback.html": true,
+      "https://modubokyak.com/check/#invite=1": true
+    },
+    "stringPresenceLimitation": "Strings establish inclusion only, not control flow or device execution."
+  },
+  "currentSourceHashes": [
+    {
+      "path": "care-app/app.json",
+      "sha256": "158A100E49FEBF12D257EED238990D0FC144721AD502DB3A12A03A11E0A1C1F7"
+    },
+    {
+      "path": "care-app/eas.json",
+      "sha256": "7200E20D51A7AF6800CDAF16FE36B635B6E8FD32D4376951AD02737926D53502"
+    },
+    {
+      "path": "care-app/package.json",
+      "sha256": "8D1F1ECC7E39E22DF2A47C3C1371868FD80D32A4F51BB301C88736EC8BAEDDD5"
+    },
+    {
+      "path": "care-app/package-lock.json",
+      "sha256": "7F2EDD7F6E9331752FFBC81A643544722CC4E79EB3DF4C803FCB07AEC47A38A6"
+    },
+    {
+      "path": "care-app/scripts/check-server-labels.mjs",
+      "sha256": "5D72A5F37ADAC671F17BDD5D1747408C0BC01ED9F43D62510B2E0884440C6FEF"
+    },
+    {
+      "path": "care-app/scripts/generate-sounds.mjs",
+      "sha256": "81C664C7FC2CC57795D8843D90F458F5C293D9FA488CA078465E34514A7D5366"
+    },
+    {
+      "path": "care-app/scripts/load-drug-data.mjs",
+      "sha256": "EFD187290CF9B41F0494A4F9B267CE8073853C994251B23389E3E4F34157B899"
+    },
+    {
+      "path": "care-app/scripts/prepare-drug-data.mjs",
+      "sha256": "E6ADED40CAAC422B24B0765966D1DE937F0F2696C1F938877C361E4CB5640203"
+    },
+    {
+      "path": "care-app/scripts/voice-samples.mjs",
+      "sha256": "CB5D7E3250587BCFF9B59D7FC9E585178E92DA071CA41AB8AE5B44E2C24B3D0D"
+    },
+    {
+      "path": "care-app/src/__tests__/accountLocalCleanup.test.ts",
+      "sha256": "C281D1899A4582584A04049F68AB22ECD1C8DFC8FE9A6EA0893426A19C201639"
+    },
+    {
+      "path": "care-app/src/__tests__/adherence.test.ts",
+      "sha256": "2949098E8BBBFFF9099565139D99DCC44374BC5964A5DC0794CDC4772BAC4E96"
+    },
+    {
+      "path": "care-app/src/__tests__/afterLogin.test.ts",
+      "sha256": "D52156F6EF92BB06EDD637EA838F5CF433D39EDF242BAC0E4E861F5D0655DC87"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmPayload.test.ts",
+      "sha256": "2A01390C9B63A0842CE5F8AEC54FD5CB606CC99D317125530CD44C5F770939D5"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmResponse.test.ts",
+      "sha256": "878FBAAA572774B020071005F5852AF92EE38BA236E703507949063A2499DEBE"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmScreenRouteRace.test.ts",
+      "sha256": "BCCFEDD949EBEBC1CE2AE57E585A7BB2BA72A861AC0F8DAB8D9E2FC4946D446B"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmSound.test.ts",
+      "sha256": "E00EFA39C1785AF5E2F9CB2BC2C457A3475EAAA74DDF4B0081BF6CA2EB7B6FA5"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmSyncLocal.test.ts",
+      "sha256": "71EBCCCFFCABDD9A00E45AFBEA1A1814D2F2DDF79562F9D6F7E090D73269C66F"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmSyncSnapshotRace.test.ts",
+      "sha256": "995E8E9A5D575ED8DFEC0767D6F1CE4F96808E83EB51A9B96267C3F2A1E925FE"
+    },
+    {
+      "path": "care-app/src/__tests__/alarmText.test.ts",
+      "sha256": "0E4688D6394250413901C99CC366CADB2587251A03696FA710B5AA8255C38DCA"
+    },
+    {
+      "path": "care-app/src/__tests__/authHelpers.test.ts",
+      "sha256": "B51A93B1DFB34F8F8F46701BD0ACE47360051537A30FA2C538A8DAB637C71162"
+    },
+    {
+      "path": "care-app/src/__tests__/birthInput.test.ts",
+      "sha256": "FF03E6CD34E77A7CB84979C298A3E2AA35CEB83C0393C89CEE760B2C237FC3C1"
+    },
+    {
+      "path": "care-app/src/__tests__/cabinetTabs.test.ts",
+      "sha256": "61B2D7BA74B25767CFFEC4ABD588E85E636983D2A82D1877B032D0A414FAE5D9"
+    },
+    {
+      "path": "care-app/src/__tests__/checkup.test.ts",
+      "sha256": "DC547D2678785A0CB0CA6331A55CF9A75B63A5EC03C9A9AD6B0C50E2AA649C12"
+    },
+    {
+      "path": "care-app/src/__tests__/chipAliases.test.ts",
+      "sha256": "88D1EE2B7AFE404AF9E231DC1E6643114B88C18A14E6492740D695011C5CF3A4"
+    },
+    {
+      "path": "care-app/src/__tests__/conditionAliases.test.ts",
+      "sha256": "E233F860843B3492B09DC1B90556B1E3143536C2DE36599E3C54D351C536C570"
+    },
+    {
+      "path": "care-app/src/__tests__/doseSlotSelect.test.ts",
+      "sha256": "CA8F3B667313FBB0156F905C893485177C3AB96366345B37A17370AA60208B63"
+    },
+    {
+      "path": "care-app/src/__tests__/doseTimes.test.ts",
+      "sha256": "6F0709C11B6574E2BF310F9E2FD72CEFAEBF2B93322E2F96A534FEB3F4469DAC"
+    },
+    {
+      "path": "care-app/src/__tests__/fonts.test.ts",
+      "sha256": "AC8ACEAB45B07CDE149CB2A387D5B7F71A6CB36CE243502D1F2F213CCD281CCE"
+    },
+    {
+      "path": "care-app/src/__tests__/foregroundService.test.ts",
+      "sha256": "3BD054761FEC519C55068995EC02B52F816C44F3842632EC1D344E0D570C9F6A"
+    },
+    {
+      "path": "care-app/src/__tests__/healthTransferConsent.test.ts",
+      "sha256": "3EF999ECFA403D6666B1343B6AF3E48B5723F6C3B7EC347C1A9061269F1C5D23"
+    },
+    {
+      "path": "care-app/src/__tests__/intakeOutbox.test.ts",
+      "sha256": "4199A9E0BBBEA3823F333AC1C94E87CD7AF8C4681E2FCFD4F9F8FDDF0BC54EF4"
+    },
+    {
+      "path": "care-app/src/__tests__/intakeStatus.test.ts",
+      "sha256": "AF37A7D9DC480B4C7CCCD07F2562ACDE123812F0B1B4070C5D66A3848643CABF"
+    },
+    {
+      "path": "care-app/src/__tests__/intent.test.ts",
+      "sha256": "CFCA0F7A6790713B3596615FC65EB93A8A7D26EDAC1551A43FCC36746A8EBF4F"
+    },
+    {
+      "path": "care-app/src/__tests__/interactions.test.ts",
+      "sha256": "AABD9D34A02D46A63EB14744A471CB4DAC41C23904B6126BEFD3116FB580FE8E"
+    },
+    {
+      "path": "care-app/src/__tests__/introSlides.test.ts",
+      "sha256": "310AA515AABAAAE6B4933111DCEC25DCC73535CC683F2F997A543B655B0800C6"
+    },
+    {
+      "path": "care-app/src/__tests__/iosAlarmWindow.test.ts",
+      "sha256": "42104DB7DFF4CF5CABEFFF37CF7364B6D8084F30E8E9B4F8BE4F498B04B20A0E"
+    },
+    {
+      "path": "care-app/src/__tests__/kakaoSessionEdge.test.ts",
+      "sha256": "FA5273492AB8B1E92328AEFF1284153D6F28A9F92455CDAC7BB3A839C5B4A185"
+    },
+    {
+      "path": "care-app/src/__tests__/localAlarmSchedules.test.ts",
+      "sha256": "AE86E287393FFA568E44B80A03EC76A7E367A3300457CB0DDDF390E777D86829"
+    },
+    {
+      "path": "care-app/src/__tests__/logoutSafety.test.ts",
+      "sha256": "CE937598BB4BDB3019260D4439FFBC3B3867760807346812589AF75A0CA88A7E"
+    },
+    {
+      "path": "care-app/src/__tests__/medKind.test.ts",
+      "sha256": "BA8C184D234E204699BB5DFB380862D1BA94750B6DDD6A1C8CCBC40791222CA6"
+    },
+    {
+      "path": "care-app/src/__tests__/medSummary.test.ts",
+      "sha256": "738C17B057E8DF947F036B72DB0395680DBFE8702367FCB6CD743F726B282058"
+    },
+    {
+      "path": "care-app/src/__tests__/medicineIdentity.test.ts",
+      "sha256": "7DA8CC57096926ACBFE7C8460C971FE5B87B5045C4EC58FB8F65702E08E803A5"
+    },
+    {
+      "path": "care-app/src/__tests__/ocrParse.test.ts",
+      "sha256": "0F78256B92B45CC51F2EEA2F4C2285B9C650F77779FF0088169E024C7CA0AD69"
+    },
+    {
+      "path": "care-app/src/__tests__/parse.test.ts",
+      "sha256": "A1B05431C6DF9ED13036892BC4CC5506E7B2410D2DA02131B64BF32FD687A38C"
+    },
+    {
+      "path": "care-app/src/__tests__/privacyPolicy.test.ts",
+      "sha256": "B2E58654E946FB94316E05B7F3BAE6BB48640E8930F1FBBDA402C38A1E0C78C7"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheck.test.ts",
+      "sha256": "3B79CE6A73861569E5BD0C2639C5A3599E42128C72289927257586C124F7271C"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheckDraftAutosave.test.ts",
+      "sha256": "4EAB6FBC507F78AD0CC19A8A377958C373BE682C2D0D2EFC6368757B602BF602"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheckHistory.test.ts",
+      "sha256": "F061F3C856C959D7D545DE506B2CA7D4C0C610F20678AC4ACFDB7E7B6D35359F"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheckHydrationGate.test.ts",
+      "sha256": "DB7AB2EAD2C3DBC81D066DD30A42BEFE3189D58334D51D9A74548D58046C1D63"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheckRules.test.ts",
+      "sha256": "A0FF1F8A451CFC05FFC867D10098B3616EEEE8CB4178A61AEF818CF2EBF2D65F"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheckServer.test.ts",
+      "sha256": "3CBD4DC72A234F9738F47C59141AE61A6DA11B71CEF317B094D27286C13D552F"
+    },
+    {
+      "path": "care-app/src/__tests__/quickCheckShare.test.ts",
+      "sha256": "4D299C512B2ED8D6EFC0EF4860B7D54B9E46AEE9C91F8380B9FA50A86F2DBF8F"
+    },
+    {
+      "path": "care-app/src/__tests__/recordsOutbox.test.ts",
+      "sha256": "F13D18B1BCD1EC44DEFA56E389547793FA53A2261B1823CB471BAFCF13097F04"
+    },
+    {
+      "path": "care-app/src/__tests__/repeatDays.test.ts",
+      "sha256": "C9CCE01F6078673769E426023EA3FA1F181B9C97D004B604006718A3EA1E0FF3"
+    },
+    {
+      "path": "care-app/src/__tests__/schedule.test.ts",
+      "sha256": "40C60B20AEACCEA2995579E3A0AB8B372B3F0C5CAC2882B11A20B6A3243F9DAA"
+    },
+    {
+      "path": "care-app/src/__tests__/snooze.test.ts",
+      "sha256": "A3DFF26C7AF5636B47916BB477BEDCBDDEEA386CD8C2E1E30FD6EDCA241A897B"
+    },
+    {
+      "path": "care-app/src/__tests__/spokenTime.test.ts",
+      "sha256": "4BE8E184CAA7D1CE8FB96EEF08AB0E8B987536D82605B044E1BA289DC2F5D9EC"
+    },
+    {
+      "path": "care-app/src/__tests__/startup.test.ts",
+      "sha256": "3902A6C2D29CB8EF8124F8F11A8BEE6D65C7E2308CCACFD20056584F9295ECC7"
+    },
+    {
+      "path": "care-app/src/__tests__/timeOfDay.test.ts",
+      "sha256": "2C30F965FAD6CC03CDE9BD580CBE8F780101C659E60E25C6F2692A0126E0DB03"
+    },
+    {
+      "path": "care-app/src/__tests__/voiceGuideFlow.test.ts",
+      "sha256": "7B5FA0F8B692926B0F1FB80F8F19405E23E9444296978080C9BF4B5788F6220D"
+    },
+    {
+      "path": "care-app/src/__tests__/voiceParse.test.ts",
+      "sha256": "12D70009602DEE9461434D59EDF4C7AD12031C99A7067A71BC3D73878195EA02"
+    },
+    {
+      "path": "care-app/src/components/BigButton.tsx",
+      "sha256": "C40D3EE1A08297651439C8E54D81D26036EB0391C914603C277EDC5E2BA93696"
+    },
+    {
+      "path": "care-app/src/components/CareIcons.tsx",
+      "sha256": "DDB7F21192EF10A69558E4BD8E25AF7D90AF89A3B4B0A4F16E2E857390D1751E"
+    },
+    {
+      "path": "care-app/src/components/CompletionFeedback.tsx",
+      "sha256": "12E19E4A6FDFC539DE7A5D173E6095118208A2031CC835CC8CBDF2CD1B28B624"
+    },
+    {
+      "path": "care-app/src/components/IllustrationBanner.tsx",
+      "sha256": "C5A83095DD4653B2FCA5CE40DBC60077D933EA14D4C03CEF6F13796CB1E17F9A"
+    },
+    {
+      "path": "care-app/src/components/Logo.tsx",
+      "sha256": "57D19AD0BAF560608873DCE20E6F48329BBB2C05D9141834E8B8D55BDA3F1BA0"
+    },
+    {
+      "path": "care-app/src/components/MedicineMark.tsx",
+      "sha256": "A6DB2CC0B1CC0DA9D766014D1340AF7068C560F20F8168AF08604C9313092A2E"
+    },
+    {
+      "path": "care-app/src/components/RepeatPicker.tsx",
+      "sha256": "C39074F8299E616E62746C39555A053CD1DDB3ACF20F2BB01F12498E750CB967"
+    },
+    {
+      "path": "care-app/src/components/ScheduleCard.tsx",
+      "sha256": "D2F6FFA636B9AD578322FE730909ECD3B5D51D733F454E7CF780E7E9525935A7"
+    },
+    {
+      "path": "care-app/src/components/ScreenHeader.tsx",
+      "sha256": "A5A06F9DB14AF6D318E46C8F2767B01A9A5D0F6D850044D6A2A87347F15AB323"
+    },
+    {
+      "path": "care-app/src/components/SignInButtons.tsx",
+      "sha256": "7F739CBB713D51B8B611731138AC3642691C20466CEFD09053982B3551A06A4B"
+    },
+    {
+      "path": "care-app/src/components/StatusBadge.tsx",
+      "sha256": "2788C749CD1F69F6107C8B974246FFF46A2E587C6F1EAFC027207343FD4B5CE3"
+    },
+    {
+      "path": "care-app/src/components/TimeChip.tsx",
+      "sha256": "8E03D0E6DB169DF77C88D539748D9B46CF3ED82CD88F2A997237EF124FA96E4A"
+    },
+    {
+      "path": "care-app/src/components/WheelPicker.tsx",
+      "sha256": "BD9F99CBD4D1E2B04980EB94314452B38672CDEEA0474EEFD4ED4A0B69B4E74A"
+    },
+    {
+      "path": "care-app/src/lib/account.ts",
+      "sha256": "FD220AA29BDCE26D887F4BCE5CCBCDBDF0BA27FAF29314461C0FD3BFF7D6CAA2"
+    },
+    {
+      "path": "care-app/src/lib/adherence.ts",
+      "sha256": "D250BD8EF3C32556DCE27AD1A4F3EB196798ADA3FB14C429E30F27DE126BD458"
+    },
+    {
+      "path": "care-app/src/lib/alarmPayload.ts",
+      "sha256": "335506C6886C13718CAD2EFC2DC0707DB287F42B9A437E0E5E55C5DC97B29E54"
+    },
+    {
+      "path": "care-app/src/lib/alarmPermissions.ts",
+      "sha256": "BB3DC1BCEB640E9338E776CE97A859602BE0776AD0B8CE8810BF3B4036288772"
+    },
+    {
+      "path": "care-app/src/lib/alarmResponse.ts",
+      "sha256": "B42EA6136D07DE0AD64C2B1D36B6B3E0D6E3ADD3490A22CB8CAC281E376F65D1"
+    },
+    {
+      "path": "care-app/src/lib/alarmRinger.ts",
+      "sha256": "FD3AA3333619CEDC51BB3943C155C82CB297DA6C4E650F47D7CA8DDB9D22B632"
+    },
+    {
+      "path": "care-app/src/lib/alarmScreenState.ts",
+      "sha256": "814330E4F0647C330B8D9E63CD44B692D1E5A6EBCC6F1AF85780EB32CF900FB3"
+    },
+    {
+      "path": "care-app/src/lib/alarmSettings.ts",
+      "sha256": "AA0C2DA10C1180B1EF64DC5BA1F23C569D6B7ED44919087D4EA538E70B30285A"
+    },
+    {
+      "path": "care-app/src/lib/alarmSound.ts",
+      "sha256": "E1F18878D7D9EC6BA4642A2C215A932B2C4120AFB72FF22C9D2FF52C12EE0A2E"
+    },
+    {
+      "path": "care-app/src/lib/alarmSync.ts",
+      "sha256": "5CC73C75FAB57D9C9D75E0EBA67C058B3A56DCC4749FD4E5195883558795E0B6"
+    },
+    {
+      "path": "care-app/src/lib/alarmText.ts",
+      "sha256": "3FE435A2D83EC9116072653B4505BE6E3E2BFB6B6293868A74E62AE95EDAE940"
+    },
+    {
+      "path": "care-app/src/lib/analytics.ts",
+      "sha256": "C46BFECA2D4C46781288DA783BD402FC126CAE03D38E427A6EDD364B08872343"
+    },
+    {
+      "path": "care-app/src/lib/auth.ts",
+      "sha256": "F5A32980868C29A9460F1DBD197DC8EA3F4FAA3ECC4B498AB04818A09DB18D8C"
+    },
+    {
+      "path": "care-app/src/lib/authHelpers.ts",
+      "sha256": "440E6DEF25797747F45B4E4288FE397E457C0B73B7502107AA0826D592AD2827"
+    },
+    {
+      "path": "care-app/src/lib/birthInput.ts",
+      "sha256": "BA454D6E1C8A5194355D0E4D77EF20BA87B43C082C889D67DCE437F58BC55788"
+    },
+    {
+      "path": "care-app/src/lib/cabinetTabs.ts",
+      "sha256": "CE03D0056EC2E406EA43C7E8A60C2C3BA9D96351ABDFCF89859773BF8DE2DAB8"
+    },
+    {
+      "path": "care-app/src/lib/checkup.ts",
+      "sha256": "10EC4F33EE31934569E5885843099E2E3B52BB57D8D7CB87A294DF2576464FF4"
+    },
+    {
+      "path": "care-app/src/lib/chipAliases.ts",
+      "sha256": "3F551958750E81B59ECBAA554DA7E9725FD8DEFDE78C490B670ED59E32FA4B80"
+    },
+    {
+      "path": "care-app/src/lib/conditionAliases.ts",
+      "sha256": "4AF3B57FDE34F32E3B9F352E32A88190D66E30BD4C593F7CCB273AE9CE2A0EED"
+    },
+    {
+      "path": "care-app/src/lib/demo.ts",
+      "sha256": "DF1D53643AB3ED42B1431B2D10BC46E7AC00DE330A9B44251403CB3FD1933EFD"
+    },
+    {
+      "path": "care-app/src/lib/doseSlotSelect.ts",
+      "sha256": "807E2F86E5C6BE89057E22CF691EA2571DC4FE9C6E3C61953C499B4606BF37B4"
+    },
+    {
+      "path": "care-app/src/lib/doseTimes.ts",
+      "sha256": "74BBF835398C73BB6ADE37A299BBA4E44F3D19F6119674B54AD935B922103DC2"
+    },
+    {
+      "path": "care-app/src/lib/drugData.ts",
+      "sha256": "35E809D524B1F0F1D04A1DD1E8E5942FCEC34B869CEEB9D6E1B7EB7C3BCDF032"
+    },
+    {
+      "path": "care-app/src/lib/foregroundService.ts",
+      "sha256": "D173CD73833A445555226A056B1B8448017AD823B7B669BC16F5894E1667B89D"
+    },
+    {
+      "path": "care-app/src/lib/healthTransferConsent.ts",
+      "sha256": "5DC7F0E61F5BCE823917F515C9AF097D18A7F582B69D1B9A158313F390A84326"
+    },
+    {
+      "path": "care-app/src/lib/intakeOutbox.ts",
+      "sha256": "52314A01082175BCC0DD33998FF8C6BDE881156E393E20E140D0F38F2BD3677B"
+    },
+    {
+      "path": "care-app/src/lib/intakeStatus.ts",
+      "sha256": "5579D82AC365969EABCE71C4179F571D6FE4CD767674DDE16034D10E5EE3623E"
+    },
+    {
+      "path": "care-app/src/lib/intent.ts",
+      "sha256": "05AF564EE88E4E2B5611162C886B344F8F6CF68D7B3D1DCC4FE78746E0C9569E"
+    },
+    {
+      "path": "care-app/src/lib/interactions.ts",
+      "sha256": "F96CF04FEA79E2889CE6ECC0D7A312A9576730AAA8DFDE015CACDD1D21B3E2BD"
+    },
+    {
+      "path": "care-app/src/lib/introSlides.ts",
+      "sha256": "E3815236B5739075EF85BE1D0A0966C423CDBDAC5658EB3CDC2D0BB6E9CC82E9"
+    },
+    {
+      "path": "care-app/src/lib/iosAlarmWindow.ts",
+      "sha256": "6C0AA301866D55C29EBB1596B1A90E90BBB3F6C44581ED1ADF61CA6144059B2A"
+    },
+    {
+      "path": "care-app/src/lib/localAlarmSchedules.ts",
+      "sha256": "623F1E4ECE5E5AAC0DF99F8256DC3C541E47E430204F10FDA3B3EA748C338DEB"
+    },
+    {
+      "path": "care-app/src/lib/logoutSafety.ts",
+      "sha256": "6DA6EC952BB8EBF73415D7C666E0A17B8CAB43165FAA4C99E9185BCD737CDE5D"
+    },
+    {
+      "path": "care-app/src/lib/medKind.ts",
+      "sha256": "5FC736601BF2ECDAECE97449E34CD9C06BF7A94A4CC88226610BD8F2CF0F483C"
+    },
+    {
+      "path": "care-app/src/lib/medStore.ts",
+      "sha256": "D4DBC821CC696304329E86407CACF686D54DEE0EF5036091EB6EF312CCEC380E"
+    },
+    {
+      "path": "care-app/src/lib/medSummary.ts",
+      "sha256": "AF21E00DAA020B6D2CA3AAF180520E13C9FC836DA13ABB5C436C497A4A797136"
+    },
+    {
+      "path": "care-app/src/lib/medicineIdentity.ts",
+      "sha256": "F5D2D018E1F5F2ADF40B7FE54CFD487BD9EF52813243B723F431F80BFB87E82A"
+    },
+    {
+      "path": "care-app/src/lib/notifications.ts",
+      "sha256": "8E53B6777D58E2FD9B13BBF21F175577BAB01E9A94279B62AB755454BCAF853B"
+    },
+    {
+      "path": "care-app/src/lib/ocr.ts",
+      "sha256": "25CBCD82EFD7FE97A1D5A14E1B74AAA983D0A808BF0CE622018D48B4C2D5A26A"
+    },
+    {
+      "path": "care-app/src/lib/openai.ts",
+      "sha256": "0FC9273303BB2687C74C899CADB7DB1F6051ABB98060E232285EAAB3643F0C31"
+    },
+    {
+      "path": "care-app/src/lib/parse.ts",
+      "sha256": "CD8DB0A33795F26E9178E0788D1B97DB29E9612C9C9C2FAE86E699F60BAFA86C"
+    },
+    {
+      "path": "care-app/src/lib/privacyPolicy.ts",
+      "sha256": "2300BA010AC7BC7C06CBE6DE6EB84D0BB0C65EABD462FA4A58342D0C22E4E603"
+    },
+    {
+      "path": "care-app/src/lib/quickCheck.ts",
+      "sha256": "08FFDAB43EB3383BAAFA2331F5E1139FA7FDAF8BDAECAD0CD8BF23FD2A2940E1"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckDraft.ts",
+      "sha256": "DFF77D5E4FDBCB99064845985059839969A39DECC64796E05EB171D38A7E7962"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckHistory.ts",
+      "sha256": "6C48AD42A8A4824AACBF4460AD53C57D22A38CA0B31D561663546470534A68B2"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckHydration.ts",
+      "sha256": "CCA3990C19D2191B732D6D58AE2AD9EC97EE5AF1BC61E5D4D62C97A490834051"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckLabels.ts",
+      "sha256": "4BE3BC4D23D99120260BCD24831451D0DCB915CF95FB55EE4E7CD0C7005FA235"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckRules.ts",
+      "sha256": "B6CB38FE74CB09F14942FDE64C1705B85114FB8BBEE685E12ADA2998FC358E97"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckServer.ts",
+      "sha256": "1EC8EEE9AE68F882414538C0D620F85F0C72206215C14B7A5240FB4727373A13"
+    },
+    {
+      "path": "care-app/src/lib/quickCheckShare.ts",
+      "sha256": "27F4C2E902D2C7D915BA543FCD6A06AE7C473780C8BEC12560647A6CDADD1ACA"
+    },
+    {
+      "path": "care-app/src/lib/records.ts",
+      "sha256": "2C5FE1DE5ED05499236879863A882C36BD4D41C78A7155EB0102BB3EF1526660"
+    },
+    {
+      "path": "care-app/src/lib/repeatDays.ts",
+      "sha256": "A8875D1880798377ABB4785BF762945F5D60CA6E2D82EFDA51B7CE6D3C702D84"
+    },
+    {
+      "path": "care-app/src/lib/schedule.ts",
+      "sha256": "D44A59BA4AAC9E46275F423ADF290E17A061A2D6DA6FE367BF313D9296BD98AB"
+    },
+    {
+      "path": "care-app/src/lib/snooze.ts",
+      "sha256": "1CE6D3F7FB7A437CA66508A5FA063B19A581E766FAB0D1651CDC52D817337D1B"
+    },
+    {
+      "path": "care-app/src/lib/spokenTime.ts",
+      "sha256": "2C976474719ED97BBFB7C93837FE26588C4676C66EAB0B3232A07C6C14E89A34"
+    },
+    {
+      "path": "care-app/src/lib/storage.ts",
+      "sha256": "650359DF6C5B18C8733584F522443F6A78EDCBD6C3CD747B56FCE21C08ABD587"
+    },
+    {
+      "path": "care-app/src/lib/substanceNames.ts",
+      "sha256": "623CC20C437575034C30A204807B1C36B728135E8FC4AECEA83F802BEF0B035F"
+    },
+    {
+      "path": "care-app/src/lib/supabase.ts",
+      "sha256": "DDD9318237E2F97B0A5AE309C8754E7286C51D39DCE4B2C7317EE4B2377D8EE6"
+    },
+    {
+      "path": "care-app/src/lib/timeOfDay.ts",
+      "sha256": "9E06D9C7645E74079C19F36BD363A6DED76D6070AD311079D144B62FE2AE517E"
+    },
+    {
+      "path": "care-app/src/lib/voiceGuideFlow.ts",
+      "sha256": "0DD36D60688E5CDFFEDC0633C94B40B305DD99BD8965E7B5E1F2DC581544256D"
+    },
+    {
+      "path": "care-app/src/lib/voiceParse.ts",
+      "sha256": "C1D8431FCE2E9E07967D9CFA4284387AB2D9D547CC2D6BA05F8D830DC76D277B"
+    },
+    {
+      "path": "care-app/src/lib/voiceScript.ts",
+      "sha256": "4C153252D79B450B4A979CB4CA1659AF8F2AA719D9F0EF3485668D814D4B4584"
+    },
+    {
+      "path": "care-app/src/navigation/RootNavigator.tsx",
+      "sha256": "910500BC7FFE175EA5AB83AB6E1E318A8E20929D964602E50DF43262F1E83845"
+    },
+    {
+      "path": "care-app/src/navigation/afterLogin.ts",
+      "sha256": "B7B985A7385ABA069D61C4B849786693C61244EE69E504B666D88BD533CAE442"
+    },
+    {
+      "path": "care-app/src/navigation/startup.ts",
+      "sha256": "62BE5CEE251FEA4FE9F09D569BB6A3B4FE9A7C30B3BCA3C9C45B1169D97AA4A6"
+    },
+    {
+      "path": "care-app/src/navigation/types.ts",
+      "sha256": "D95C1021E8FDC87EA81A0536EE7F12A13CC5EB4DF900929ED6EFCAB9DE4130C2"
+    },
+    {
+      "path": "care-app/src/navigation/useSignIn.ts",
+      "sha256": "F311E4B381100A5CC2A187EE1F5344FF556EDE4BBA946D10BE0AD1FA1AE827E9"
+    },
+    {
+      "path": "care-app/src/screens/AccountScreen.tsx",
+      "sha256": "F44C47577AECEB7E5798B6CCF759C824CF58D767879CE65DB8009E093ADA7706"
+    },
+    {
+      "path": "care-app/src/screens/AlarmPromptScreen.tsx",
+      "sha256": "FA71B3C1242B4B72A3A1C9BAB7467CA4CB4BD43A24D2AD98251C2B60CBBA270E"
+    },
+    {
+      "path": "care-app/src/screens/AlarmScreen.tsx",
+      "sha256": "E31A4A23019220651C099D95402FA7571FBB99BC61B928D9096FD220A0B64107"
+    },
+    {
+      "path": "care-app/src/screens/AlarmSoundScreen.tsx",
+      "sha256": "9715423ABB0C17EBEB80C6F52B082D483F4B69E71BFEF912F938D0500AD88EB8"
+    },
+    {
+      "path": "care-app/src/screens/ButtonRegisterScreen.tsx",
+      "sha256": "BA4DCF3AD2DDD047D20B24413C6D1F62F89FC2B9C6DCCB9F47F8F4F8426F629F"
+    },
+    {
+      "path": "care-app/src/screens/CabinetScreen.tsx",
+      "sha256": "96121C72D4BC0423D53E02E18BE4C39BCBAA95BE82803727C4B44FBF444BA3EF"
+    },
+    {
+      "path": "care-app/src/screens/CheckupScreen.tsx",
+      "sha256": "C8E248D87522D0979C92E94BD45669759DD5C6A2BB731F0E4F0D48153325FE4F"
+    },
+    {
+      "path": "care-app/src/screens/ConsentScreen.tsx",
+      "sha256": "B62621A35B9208F6A333DA82359D662929E311DA39ED354BA9CC6A3CCB9AF714"
+    },
+    {
+      "path": "care-app/src/screens/DoseTimeScreen.tsx",
+      "sha256": "CAA61EC610CEE9B7EE285A8C37A4AB740F75CA6567A46139498DA5C91B1ABC13"
+    },
+    {
+      "path": "care-app/src/screens/EmailLoginScreen.tsx",
+      "sha256": "3A0BAEDA1A250E3D1297A6D00B5D5E81C4FADE0FBB21DFD81181704ED9E78D8B"
+    },
+    {
+      "path": "care-app/src/screens/HomeScreen.tsx",
+      "sha256": "1BB67B2A0DC742BCE1FBB282B0B3C368F20ADC5C3EEB645AF3D5FC9027C4F64A"
+    },
+    {
+      "path": "care-app/src/screens/InteractionScreen.tsx",
+      "sha256": "E6F2C30F66B22AFA21CEEB8A84EE711B49DD72FB1A5A2F803458FD435E80CDD0"
+    },
+    {
+      "path": "care-app/src/screens/IntroScreen.tsx",
+      "sha256": "FC3E3E64DE3CADBDD5468EFDBF3AA062F3117ED2F18029D197DF8A325D822AE3"
+    },
+    {
+      "path": "care-app/src/screens/LoginScreen.tsx",
+      "sha256": "D10D504640C857E4259D51BB715F821E1D39119B41EBAE7A90F8306347936C3F"
+    },
+    {
+      "path": "care-app/src/screens/MedicineDetailScreen.tsx",
+      "sha256": "DB1B007377C9D952EEA5CEA1E023BC0E158099AAF5060A0BA2E7910067E0F452"
+    },
+    {
+      "path": "care-app/src/screens/MedicineSearchScreen.tsx",
+      "sha256": "491046E5A190CB7A9872EF1145D47E547D2F325B3E75E3C617418119E3DAA156"
+    },
+    {
+      "path": "care-app/src/screens/OcrRegisterScreen.tsx",
+      "sha256": "D094829DF50094FD2D752329903BCC116084FA4CE7C7A7E6D7E1ABC93D464D92"
+    },
+    {
+      "path": "care-app/src/screens/PrivacyScreen.tsx",
+      "sha256": "115DADD0210C36367182B15AFE115904696663807F81B20F011F9961C684B0E8"
+    },
+    {
+      "path": "care-app/src/screens/QuickCheckAnalyzingScreen.tsx",
+      "sha256": "B071F99216F543A64CAA50800627E275097EE45EA05B9E17CE82C074CD60C9AF"
+    },
+    {
+      "path": "care-app/src/screens/QuickCheckHistoryScreen.tsx",
+      "sha256": "40AA7DF48E9CC0AE47AF2898C638DF02990A2D03D3AC8E3B6DF5DB239F2EDF24"
+    },
+    {
+      "path": "care-app/src/screens/QuickCheckInputScreen.tsx",
+      "sha256": "C5EF4097AEE102AE3EAF6AB4FEB4B81D20D211AA58ED948BD2596FE8994F79F8"
+    },
+    {
+      "path": "care-app/src/screens/QuickCheckResultScreen.tsx",
+      "sha256": "476C8517CD290EA688CCECC42F103C0DD955F2218FD1A2B9AB0AEB60C68CAADB"
+    },
+    {
+      "path": "care-app/src/screens/RecordScreen.tsx",
+      "sha256": "FB75384AF07AF3C4BDFE4261B2098B0953B870BDC7BF2DAC8A6077EB21960943"
+    },
+    {
+      "path": "care-app/src/screens/RegisterMethodScreen.tsx",
+      "sha256": "1C8FF63CFFA511E3F3CCFA3F34316FB3A98C1AF45F0BE0BE101DE2E9EC4AE1DA"
+    },
+    {
+      "path": "care-app/src/screens/SettingsScreen.tsx",
+      "sha256": "F33C2101835759A723B4BCDAC68B64A7AE1FBFAAEAC1EEA58F3773F0DDD2A489"
+    },
+    {
+      "path": "care-app/src/screens/SnoozeCountdownScreen.tsx",
+      "sha256": "1EEC480C340AE76A86188BCE85072396215C91F099C11B9D1FDAF2D1323857BD"
+    },
+    {
+      "path": "care-app/src/screens/SnoozePickerScreen.tsx",
+      "sha256": "6EE639837E2B8306C5CA2AFC9475CEA8A945C604D9B99A76E75A4DA482279BE9"
+    },
+    {
+      "path": "care-app/src/screens/VoiceGuideScreen.tsx",
+      "sha256": "C4182B6E70A8C59CF987F7CF97098A22267264288D4A32D6526001F81B7A61BE"
+    },
+    {
+      "path": "care-app/src/theme/applyPretendard.tsx",
+      "sha256": "AB8E0A251F38AD135D848A22DFB42A3FD08D53DEAAC7D1F70B916D28D5ECFA9F"
+    },
+    {
+      "path": "care-app/src/theme/fonts.ts",
+      "sha256": "7C939EF8D6D5788497F9925241CF6EF6F4CC52AB3AF973633BC45C76E60DCC71"
+    },
+    {
+      "path": "care-app/src/theme/tokens.ts",
+      "sha256": "2348D08FFDE2629F45FFA9588CEE236D351DFC649E9BA753BE6F86F011CB76B3"
+    },
+    {
+      "path": "care-app/supabase/functions/ai/index.ts",
+      "sha256": "0D1F13F3BE649A0232B5A5459D4168C297172BBCBEEBC7E12AF7B7F68464C0E9"
+    },
+    {
+      "path": "care-app/supabase/functions/ai/kakaoSession.ts",
+      "sha256": "BCF9C284DB8B3CF1D929C20BD37309406E793361C2B211025FC0597473F20A7F"
+    },
+    {
+      "path": "care-app/supabase/migrate-alarm-events.sql",
+      "sha256": "D241C57E59C009C8A07B98CC4D2D1D9674B6A9568089A22891428F2E4162558D"
+    },
+    {
+      "path": "care-app/supabase/migrate-atc-class-members.sql",
+      "sha256": "5F5E03679DA99C6C9CFABAB5B7A6050282E60D59358FE03A2A56B497164F3E3A"
+    },
+    {
+      "path": "care-app/supabase/migrate-auth-1-additive.sql",
+      "sha256": "16DA4FE65B71E740576339D65D02DF87DF3588072CEB060E155DC40827218E35"
+    },
+    {
+      "path": "care-app/supabase/migrate-auth-2-lockdown.sql",
+      "sha256": "1FB9ECCAE80B5AAE8CECE3713D275C5796E18B34415C1CA5882561722718DC1A"
+    },
+    {
+      "path": "care-app/supabase/migrate-class-bridge-2.sql",
+      "sha256": "3911453160B8862CD5226F40ED72989CEAEF44FBB126C9E9C8CA8BE5FE375AEF"
+    },
+    {
+      "path": "care-app/supabase/migrate-class-bridge.sql",
+      "sha256": "1893F4FE212B330724EE63FD67A921A7B5B4ACDBFE8E3019FE8C1560CBBB9CB7"
+    },
+    {
+      "path": "care-app/supabase/migrate-dose-amount.sql",
+      "sha256": "664FBC51D936943EF65CC5C96E964832C1D3DA420CF0E6A6B02E7D203E2BF776"
+    },
+    {
+      "path": "care-app/supabase/migrate-drop-guardian.sql",
+      "sha256": "56F348943E3C5AE2F8E524902CA3DDDB34A2C6F5CA243BB5E153E5BE03693BC3"
+    },
+    {
+      "path": "care-app/supabase/migrate-drug-data.sql",
+      "sha256": "B4D595C43DB21A6D32FCAB0879C2E6D0F5C5DA5C177F527515FD30923FAE46C7"
+    },
+    {
+      "path": "care-app/supabase/migrate-kakao-auth.sql",
+      "sha256": "24B2DE72D4F76FD67D52EDF5600314FDA8175802171C95B96065EE33354C01A3"
+    },
+    {
+      "path": "care-app/supabase/migrate-kakao-link.sql",
+      "sha256": "20F5ED1D9373A1FD3BC35CC3D7844C07E1A74269EC73FC763549D1FB979BE676"
+    },
+    {
+      "path": "care-app/supabase/migrate-phone.sql",
+      "sha256": "8E7CB896EC7C2DFA190A20BC36A5F57FCC194BD02EA09B27F87BBCB040DF6218"
+    },
+    {
+      "path": "care-app/supabase/migrate-profile.sql",
+      "sha256": "6167105789541A2F576D48E08FE3721B2E98245B184BE5D6666E5F324BD6A709"
+    },
+    {
+      "path": "care-app/supabase/migrate-quick-check-rpc.sql",
+      "sha256": "AA07C3DE20DAA2036D9C390A6FF117D631739C070D09634BF55E0A33CC084D5B"
+    },
+    {
+      "path": "care-app/supabase/migrate-quick-check.sql",
+      "sha256": "3B81CE0846BD3E81CF93506942A5912D9A7B3B89705C2663583BC60B26B98E95"
+    },
+    {
+      "path": "care-app/supabase/migrate-rls-tier1.sql",
+      "sha256": "94E5C30AC00546A64DDAEE78C87CD6E45A70C89CA434FC92D50059D74A2BE87E"
+    },
+    {
+      "path": "care-app/supabase/migrate-rule-side-roles.sql",
+      "sha256": "BF8A889AC318747F4318D37C594F45C1D81F8E9B36B0FF326D380054DC880C26"
+    },
+    {
+      "path": "care-app/supabase/migrate-status.sql",
+      "sha256": "8255FC343B7A24DB89A9CD04A79015F35A9D2F831DEE6684991A203BC403DC1E"
+    },
+    {
+      "path": "care-app/supabase/migrate-substance-aliases.sql",
+      "sha256": "2BDF207A55C202990F5077912A0EAEAAF30C5E3B800CE0C86D19EB7CCD73DC15"
+    },
+    {
+      "path": "care-app/supabase/migrate-substance-expand.sql",
+      "sha256": "D7808BFD6072CA514B2A1128C2915313E811E7C29E111C8DF54D0E348358DDED"
+    },
+    {
+      "path": "care-app/supabase/migrate-usage-retention.sql",
+      "sha256": "11D64F433F7339D43DCBC8B96A09777CEC9023EB7D396DD0872351EECEDC69B0"
+    },
+    {
+      "path": "care-app/supabase/migrate-voice-guide-events.sql",
+      "sha256": "45CEF2D0AF881EDA9EA2C2F689BC5CECC9EB2853BDFD1B77A67CF2CBE55E2939"
+    },
+    {
+      "path": "care-app/supabase/schema.sql",
+      "sha256": "0BEEAEE314D53328DACFFA98098AB8D9FDABA2B4E16E1C163D8C40E0438A6468"
+    },
+    {
+      "path": "care-app/supabase/seed/drug_product.csv",
+      "sha256": "3C6EC50D66063D2B2E82CB2EB3F9D3D7C612FEDE49687F05C843B505F1357AD6"
+    },
+    {
+      "path": "care-app/supabase/seed/dur_contraindication.csv",
+      "sha256": "C998B5A17FC83A61B40EB59382BEE4E16B5A06F952BDC571335A969BCCACE808"
+    },
+    {
+      "path": "care-app/supabase/seed/dur_product_ingredient.csv",
+      "sha256": "15BA19DDC3B5A60C7CCBCD174BBC0F58CBB8BD86FC843F8318D7D99C11A01ED3"
+    },
+    {
+      "path": "care-app/supabase/seed/substance_expand_candidates.csv",
+      "sha256": "C7B102DCF4A482E454212C688B7BEE41CCCBF14F6C55B34A3504A3A4913F8BB8"
+    },
+    {
+      "path": "tools/hff/.gitignore",
+      "sha256": "30B43E777E58165EBD24028576CE1B202ADFE47E4313AF78EFF3E12A8968214E"
+    },
+    {
+      "path": "tools/hff/__pycache__/build_rawmtrl_map.cpython-311.pyc",
+      "sha256": "0315CCA325E6191B9A3D525FBF6F42CF61BCB6678AF96164E6691312775DECB2"
+    },
+    {
+      "path": "tools/hff/build_limits_sql.py",
+      "sha256": "8BEA11B7FA0CEAD57C5C21220D51F1F2E0BE9081847CDD75DA8AA116712B00CF"
+    },
+    {
+      "path": "tools/hff/build_rawmtrl_map.py",
+      "sha256": "503DBEE29A1AC8D5E4910456255F303D01650E10543AC5172FAE2D6216EA8572"
+    },
+    {
+      "path": "tools/hff/fetch_hff.py",
+      "sha256": "2D9FE9EB342459225336956DE98F293750605BAE877B0BB02BD2AF273A118212"
+    },
+    {
+      "path": "tools/hff/limits_map_report.csv",
+      "sha256": "7D3EA99DB6207A28814A63F50845197033B2D21A855A67ED501134230768F487"
+    },
+    {
+      "path": "tools/hff/rawmtrl_map_draft.csv",
+      "sha256": "FCCFE21E81888257185912D5F001EEAA8AADEF62B9E5E6279F6CB42DB9F2B834"
+    },
+    {
+      "path": "tools/hff/sql/load-hff-1-stage.sql",
+      "sha256": "0E2C205DE988D19083B04D9371B14EC9ACD438FAD35CA0CE9C0ABA9A2F2A1430"
+    },
+    {
+      "path": "tools/hff/sql/load-hff-2-transform.sql",
+      "sha256": "E75A8C21F59DA52D7382632580178ADAAC3C764DDC99ECFAA8FD3109A4050419"
+    },
+    {
+      "path": "tools/hff/sql/load-ingredient-map.sql",
+      "sha256": "ACE625324CA0C4ADCF7E9FBD616984E80CC715D2E03214B72808F8E6ADE26F1E"
+    },
+    {
+      "path": "tools/hff/sql/load-limits.sql",
+      "sha256": "76E9987EF921B46B7575C8A12F2F3F145E63986E4EC31EE8B3DB99668F76F1F8"
+    },
+    {
+      "path": "tools/hff/substance.csv",
+      "sha256": "CBE87B5FF02FD1CC153AF167E3F8EFC5C9C2E8184C8E6864988DDB84F51313A3"
+    }
+  ],
+  "currentWorktreeStatus": [
+    "M care-app/.easignore",
+    " M care-app/.gitignore",
+    " M care-app/app.json",
+    " M care-app/eas.json",
+    " M care-app/src/__tests__/healthTransferConsent.test.ts",
+    " M care-app/src/lib/drugData.ts",
+    " M care-app/src/lib/healthTransferConsent.ts",
+    " M care-app/src/lib/privacyPolicy.ts",
+    " M care-app/src/screens/MedicineDetailScreen.tsx",
+    "?? care-app/scripts/audit-release-runtime.cjs",
+    "?? care-app/scripts/audit-review-evidence.cjs",
+    "?? care-app/scripts/audit-store-readiness.cjs",
+    "?? care-app/scripts/audit-testflight.cjs",
+    "?? care-app/scripts/check-asc-build.cjs",
+    "?? care-app/scripts/corporate-iphone-release.cjs",
+    "?? care-app/scripts/prepare-asc-upload.cjs",
+    "?? care-app/scripts/save-review-contact.cjs",
+    "?? care-app/scripts/verify-corporate-ipa.cjs",
+    "?? care-app/scripts/verify-corporate-signing.cjs",
+    "?? care-app/scripts/verify-live-data.mjs",
+    "?? care-app/src/__tests__/drugInfoConsent.test.ts",
+    "?? docs/ios-release-2026-10-29/",
+    "?? docs/ios-release-2026-11-02/",
+    "?? \"iOS-\\353\\260\\260\\355\\217\\254-\\354\\244\\200\\353\\271\\204\\354\\236\\220\\353\\243\\214/\""
+  ],
+  "authPublic": {
+    "status": 200,
+    "appleEnabled": true,
+    "emailEnabled": true,
+    "emailAutoconfirm": true,
+    "allowedAppleAudienceVerified": false
+  },
+  "rpc": [
+    {
+      "names": [
+        "철분",
+        "갑상선약"
+      ],
+      "status": 200,
+      "elapsedMs": 89,
+      "unresolved": [],
+      "findingCodes": [
+        "iron_levothyroxine_absorption"
+      ],
+      "resolvedCount": 2
+    },
+    {
+      "names": [
+        "여드름약"
+      ],
+      "status": 200,
+      "elapsedMs": 381,
+      "unresolved": [
+        "여드름약"
+      ],
+      "findingCodes": [],
+      "resolvedCount": 0
+    }
+  ],
+  "referenceReads": [
+    {
+      "table": "drug_product",
+      "status": 200,
+      "anyRow": true
+    },
+    {
+      "table": "dur_product_ingredient",
+      "status": 200,
+      "anyRow": true
+    },
+    {
+      "table": "dur_contraindication",
+      "status": 200,
+      "anyRow": true
+    }
+  ],
+  "publicPages": [
+    {
+      "url": "https://modubokyak.com/privacy/",
+      "status": 200,
+      "oldAutomaticAiPhrasePresent": true,
+      "mentionsAiButton": false,
+      "appCallbackSchemePresent": false
+    },
+    {
+      "url": "https://modubokyak.vercel.app/kakao-callback.html",
+      "status": 200,
+      "oldAutomaticAiPhrasePresent": false,
+      "mentionsAiButton": false,
+      "appCallbackSchemePresent": true
+    }
+  ]
+}

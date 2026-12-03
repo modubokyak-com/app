@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-10-30T13:09:51.763Z",
+  "ascAppId": "6828423179",
+  "email": "[PRIVATE_EMAIL]",
+  "testerId": "44dc1a2e-6754-4d89-8c85-4bf33219eaaa",
+  "groupId": "de4d51f2-9416-41f2-ba79-fbf0e03cae22",
+  "testerRegistered": true,
+  "membershipVerified": true,
+  "testerState": null,
+  "buildLinked": true,
+  "invitationRequestAccepted": false,
+  "invitationError": {
+    "status": 409,
+    "codes": [
+      "STATE_ERROR.TESTER_INVITE.NO_INSTALLABLE_BUILDS"
+    ],
+    "details": [
+      "Tester has no installable build."
+    ]
+  },
+  "emailDeliveryVerified": false,
+  "betaReviewSubmitted": false,
+  "appReviewSubmitted": false,
+  "released": false
+}

@@ -4,6 +4,14 @@
     "appVersionSource": "local"
   },
   "build": {
+    "production-ahnpharm": {
+      "extends": "production",
+      "channel": "production-ahnpharm",
+      "ios": {
+        "autoIncrement": false,
+        "credentialsSource": "local"
+      }
+    },
     "development": {
       "developmentClient": true,
       "distribution": "internal",
@@ -26,21 +34,33 @@
       }
     },
     "production": {
-      "channel": "production",
+      "channel": "production-ahnpharm",
       "autoIncrement": true,
       "android": {
         "buildType": "app-bundle"
       },
       "ios": {
-        "buildConfiguration": "Release"
+        "buildConfiguration": "Release",
+        "autoIncrement": false
       }
     }
   },
   "submit": {
     "production": {
       "ios": {
-        "ascAppId": "6797708328",
+        "ascAppId": "6828423179",
+        "appleTeamId": "8C8C8SZG55",
         "language": "ko-KR"
+      }
+    },
+    "production-ahnpharm": {
+      "extends": "production",
+      "ios": {
+        "ascAppId": "6828423179",
+        "appleTeamId": "8C8C8SZG55",
+        "ascApiKeyPath": ".expo/ahnpharm-signing/AuthKey_YT9XM8CUGF.p8",
+        "ascApiKeyId": "YT9XM8CUGF",
+        "ascApiKeyIssuerId": "fcb6e937-73cd-42fc-bafd-f8f6825df558"
       }
     }
   }

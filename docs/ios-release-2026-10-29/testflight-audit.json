@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-10-30T13:09:52.525Z",
+  "ascAppId": "6828423179",
+  "readOnly": false,
+  "groups": [
+    {
+      "id": "e7923311-3321-4012-b068-a77cde4fddc7",
+      "name": "법인 내부 테스트",
+      "createdDate": "2026-10-30T13:05:21.721Z",
+      "isInternalGroup": true,
+      "hasAccessToAllBuilds": false,
+      "publicLinkEnabled": null,
+      "publicLinkId": null,
+      "publicLinkLimitEnabled": null,
+      "publicLinkLimit": null,
+      "publicLink": null,
+      "feedbackEnabled": true,
+      "iosBuildsAvailableForAppleSiliconMac": true,
+      "iosBuildsAvailableForAppleVision": true
+    },
+    {
+      "id": "de4d51f2-9416-41f2-ba79-fbf0e03cae22",
+      "name": "법인 외부 테스트",
+      "createdDate": "2026-10-30T13:09:12.224Z",
+      "isInternalGroup": false,
+      "hasAccessToAllBuilds": null,
+      "publicLinkEnabled": false,
+      "publicLinkId": null,
+      "publicLinkLimitEnabled": false,
+      "publicLinkLimit": null,
+      "publicLink": null,
+      "feedbackEnabled": true,
+      "iosBuildsAvailableForAppleSiliconMac": true,
+      "iosBuildsAvailableForAppleVision": true
+    }
+  ],
+  "buildBetaDetail": {
+    "id": "31fc2876-e970-4bcf-a024-59a89b7377d1",
+    "autoNotifyEnabled": true,
+    "internalBuildState": "READY_FOR_BETA_TESTING",
+    "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+  },
+  "testerCount": 1,
+  "candidateTester": [
+    {
+      "id": "44dc1a2e-6754-4d89-8c85-4bf33219eaaa",
+      "lastName": null,
+      "firstName": null,
+      "inviteType": "EMAIL",
+      "state": "NOT_INVITED",
+      "appDevices": [],
+      "email": "[PRIVATE_EMAIL]"
+    }
+  ],
+  "candidateAccount": []
+}

@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-11-02T06:18:29.496Z",
+  "bundle": "com.ahnpharm.modubokyak",
+  "team": "8C8C8SZG55",
+  "ascAppId": "6828423179",
+  "buildSigningReady": true,
+  "uploadKeyReady": true,
+  "signingSource": "local",
+  "certificateSerial": "4767a3a15d44957f6cfd4b50d047314c",
+  "certificateSubject": "UID=8C8C8SZG55\nCN=iPhone Distribution: AhnPharm Inc. (8C8C8SZG55)\nOU=8C8C8SZG55\nO=AhnPharm Inc.\nC=US",
+  "certificateExpires": "2027-10-29T13:37:46.000Z",
+  "profileName": "*[expo] com.ahnpharm.modubokyak AppStore 2026-10-29T13:47:49.035Z",
+  "profileUUID": "d173bb85-7d80-4bb8-a71f-623af077dca9",
+  "profileExpires": "2027-10-29T13:37:46.000Z",
+  "profileApplicationIdentifier": "8C8C8SZG55.com.ahnpharm.modubokyak",
+  "uploadKeySource": "local",
+  "uploadKeyId": "YT9XM8CUGF"
+}

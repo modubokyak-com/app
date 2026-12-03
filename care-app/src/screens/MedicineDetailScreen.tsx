@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { Image, View, Text, ScrollView, StyleSheet, Pressable, Alert, ActivityIndicator } from "react-native";
 import { useNavigation, useRoute } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -40,6 +40,16 @@ export function MedicineDetailScreen() {
   const [kind, setKindState] = useState<MedKind | null>(null);
   const [info, setInfo] = useState<string | null>(null);
   const [infoLoading, setInfoLoading] = useState(false);
+  const infoRequest = useRef(0);
+  const infoBusy = useRef(false);
+
+  useEffect(() => {
+    infoRequest.current += 1;
+    infoBusy.current = false;
+    setInfo(null);
+    setInfoLoading(false);
+    return () => { infoRequest.current += 1; };
+  }, [scheduleId]);
   const [warnCount, setWarnCount] = useState<number | null>(null);
   // 일정 조회 실패. 없으면 "불러오는 중..."이 영원히 남는다 — 오류와 다시 시도를 보인다.
   const [loadFailed, setLoadFailed] = useState(false);
@@ -57,13 +67,30 @@ export function MedicineDetailScreen() {
       setSched(s);
       setKindState(resolveKind(s.medicine_name, await getKindMap()));
 
-      // AI 설명 — 엣지 함수에 ?op=druginfo 가 배포돼 있어야 온다. 없으면 조용히 비운다.
-      setInfoLoading(true);
-      const text = await fetchDrugInfo(s.medicine_name);
-      if (alive) { setInfo(text); setInfoLoading(false); }
+      // 약 설명은 사용자가 버튼을 누르고 AI 전송에 동의한 뒤에만 조회한다.
     })();
     return () => { alive = false; };
   }, [scheduleId, attempt]);
+
+  const loadDrugInfo = async () => {
+    if (!sched || infoBusy.current) return;
+    infoBusy.current = true;
+    const request = ++infoRequest.current;
+    setInfoLoading(true);
+    try {
+      const text = await fetchDrugInfo(sched.medicine_name);
+      if (request === infoRequest.current && text) setInfo(text);
+    } catch (error) {
+      if (request === infoRequest.current) {
+        Alert.alert("약 설명 조회 실패", error instanceof Error ? error.message : "잠시 후 다시 시도해 주세요.");
+      }
+    } finally {
+      if (request === infoRequest.current) {
+        infoBusy.current = false;
+        setInfoLoading(false);
+      }
+    }
+  };
 
   // 이 약이 다른 약과 부딪치는지 — 약장 배너와 같은 판정을 이 약 기준으로만 센다.
   useEffect(() => {
@@ -226,9 +253,14 @@ export function MedicineDetailScreen() {
             <Text style={styles.infoText}>{info}</Text>
           ) : (
             <Text style={styles.infoEmpty}>
-              이 약의 설명을 찾지 못했어요.{"\n"}약사나 의사에게 확인해 주세요.
+              약 이름을 OpenAI로 보내 AI 설명을 조회할 수 있어요.{"\n"}조회하지 않아도 일정과 알람은 이용할 수 있어요.
             </Text>
           )}
+          <BigButton
+            label={infoLoading ? "약 설명 조회 중…" : info ? "AI 약 설명 다시 보기" : "AI 약 설명 보기"}
+            onPress={() => { void loadDrugInfo(); }}
+            disabled={infoLoading}
+          />
         </View>
 
         {/* 약사 확인 안내 — "약사에게 물어보기" 버튼 대신 문구로 (회의 결정) */}

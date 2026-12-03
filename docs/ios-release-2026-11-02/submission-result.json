@@ -1,0 +1,82 @@
+﻿{
+    "id":  "c80e3f0b-1eef-4881-b23e-f88452250008",
+    "status":  "FINISHED",
+    "platform":  "IOS",
+    "app":  {
+                "id":  "9a2d6e1c-8def-4482-a528-a843f9271eb0",
+                "name":  "goodday",
+                "slug":  "goodday",
+                "ownerAccount":  {
+                                     "id":  "eef2d6db-0308-44d1-9f5f-011eaa189d94",
+                                     "name":  "hey9991s-team"
+                                 }
+            },
+    "iosConfig":  {
+                      "ascAppIdentifier":  "6828423179"
+                  },
+    "logFiles":  [
+
+                 ],
+    "createdAt":  "2026-11-02T06:27:27.570Z",
+    "completedAt":  "2026-11-02T06:27:38.418Z",
+    "canRetry":  false,
+    "maxRetryTimeMinutes":  1440,
+    "submittedBuild":  {
+                           "id":  "924bfca3-8b89-40ba-b3ff-eb5994ceeac7",
+                           "status":  "FINISHED",
+                           "platform":  "IOS",
+                           "artifacts":  {
+                                             "buildUrl":  "https://expo.dev/artifacts/eas/PoSIyZMBh7HPcwN35BmtcZv_HuhM_LVnWVcAf8u8D60.ipa",
+                                             "xcodeBuildLogsUrl":  "https://storage.googleapis.com/eas-workflows-production/logs/9a2d6e1c-8def-4482-a528-a843f9271eb0/924bfca3-8b89-40ba-b3ff-eb5994ceeac7/2026-11-02T06%3A21%3A08Z-924bfca3-8b89-40ba-b3ff-eb5994ceeac7-xcode.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256\u0026X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261102%2Fauto%2Fstorage%2Fgoog4_request\u0026X-Goog-Date=20261102T062801Z\u0026X-Goog-Expires=900\u0026X-Goog-SignedHeaders=host\u0026X-Goog-Signature=10e90223c76b31d2e883624267079f72f0cb9e88dd648d8413fa147d7241da2e9319e3ba0d9aefed7fec43ec0d79e08e4fae798adcb8fa669944cdfcdadc096f0c3f5519e02ef1b55604484828e7b6cd1167d82df3bba1848f87c02567ead9abc54446c0adc0b1d56cdbb46935ec3ef29bd930a2ddcfced30d5d0a1d5ddf44ef4094df8be96da369d28a255b7b7b2dcd971ba602a4a3c0ef1c06006071380aa952ddfeeadbc84f58954ff47115f3d0ad684ac35a1d92f25039fbb08997c3bf62e8495944fd92167a0f845ba88a375198d35fd8efaad60c68c439eb7d597f5b1cee11a83047b50bf87a117c539f6c355df8cbd6ac0538600622a0455344fcc684",
+                                             "applicationArchiveUrl":  "https://expo.dev/artifacts/eas/PoSIyZMBh7HPcwN35BmtcZv_HuhM_LVnWVcAf8u8D60.ipa"
+                                         },
+                           "fingerprint":  {
+                                               "id":  "01a19aeb-210f-7f9e-b020-445b72971a3b",
+                                               "hash":  "b2fb6a5409352da5984256552a266e681e61378d"
+                                           },
+                           "initiatingActor":  {
+                                                   "id":  "b00692bf-b76e-438c-bd3b-3f3abdc7a6ad",
+                                                   "displayName":  "shawn777"
+                                               },
+                           "logFiles":  [
+                                            "https://storage.googleapis.com/eas-workflows-production/logs/9a2d6e1c-8def-4482-a528-a843f9271eb0/924bfca3-8b89-40ba-b3ff-eb5994ceeac7/2026-11-02T06%3A21%3A08Z-172beae7-4f44-4099-a89b-4a8da1fef5ae.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256\u0026X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261102%2Fauto%2Fstorage%2Fgoog4_request\u0026X-Goog-Date=20261102T062801Z\u0026X-Goog-Expires=900\u0026X-Goog-SignedHeaders=host\u0026X-Goog-Signature=448242aeac3c063c1245f9da27dd199ca952222b74458c637ed00eb87afe4e4db929db492d79953d00934432647abf6e834141c183ef5278695b02820be02f25f19539b9b22c12d3254f80ca11298998d20c874184e7fef053a77a8884e588c00a5cc71b6de6aa184b6535ac3f2cd1b2c83ad3b83280e5890d9ab0bad76ef9afbaff1ac00d05730ea5f78af899c1b93f36066526688e1503d90a01a768c42c336d9df53aad4b0eedfa266a42b2f3b1fe2cb333a656f43814a0bb98c5cbfc2e4765190f440ec08fec7d8ac71cb5d4b360c72ccbc37c22b252cb205a79a8132ac12c3fe4887b93bff5ac032c9094e923d4a769455645913fe6c62b228a1b10d773",
+                                            "https://storage.googleapis.com/eas-workflows-production/logs/9a2d6e1c-8def-4482-a528-a843f9271eb0/924bfca3-8b89-40ba-b3ff-eb5994ceeac7/2026-11-02T06%3A21%3A08Z-924bfca3-8b89-40ba-b3ff-eb5994ceeac7-xcode.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256\u0026X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261102%2Fauto%2Fstorage%2Fgoog4_request\u0026X-Goog-Date=20261102T062801Z\u0026X-Goog-Expires=900\u0026X-Goog-SignedHeaders=host\u0026X-Goog-Signature=10e90223c76b31d2e883624267079f72f0cb9e88dd648d8413fa147d7241da2e9319e3ba0d9aefed7fec43ec0d79e08e4fae798adcb8fa669944cdfcdadc096f0c3f5519e02ef1b55604484828e7b6cd1167d82df3bba1848f87c02567ead9abc54446c0adc0b1d56cdbb46935ec3ef29bd930a2ddcfced30d5d0a1d5ddf44ef4094df8be96da369d28a255b7b7b2dcd971ba602a4a3c0ef1c06006071380aa952ddfeeadbc84f58954ff47115f3d0ad684ac35a1d92f25039fbb08997c3bf62e8495944fd92167a0f845ba88a375198d35fd8efaad60c68c439eb7d597f5b1cee11a83047b50bf87a117c539f6c355df8cbd6ac0538600622a0455344fcc684"
+                                        ],
+                           "app":  {
+                                       "id":  "9a2d6e1c-8def-4482-a528-a843f9271eb0",
+                                       "name":  "goodday",
+                                       "slug":  "goodday",
+                                       "ownerAccount":  {
+                                                            "id":  "eef2d6db-0308-44d1-9f5f-011eaa189d94",
+                                                            "name":  "hey9991s-team"
+                                                        }
+                                   },
+                           "updateChannel":  {
+                                                 "id":  "01a18b26-49f5-7502-a14b-8335289a92dc",
+                                                 "name":  "production-ahnpharm"
+                                             },
+                           "distribution":  "STORE",
+                           "buildProfile":  "production-ahnpharm",
+                           "appIdentifier":  "com.ahnpharm.modubokyak",
+                           "sdkVersion":  "54.0.0",
+                           "appVersion":  "1.1.0",
+                           "appBuildVersion":  "2",
+                           "runtime":  {
+                                           "id":  "01a18b26-c648-7e21-82fe-02d5ffe09da8",
+                                           "version":  "1.1.0"
+                                       },
+                           "gitCommitHash":  "210a479c2430664fa562e2e1f7ea9becbf616882",
+                           "gitCommitMessage":  "chore(build): Android versionCode 19(APK) · iOS buildNumber 43 — 전송 동의창 제거 빌드 (EAS b698fd03 / 6f9639d0)\n\nCo-Authored-By: Claude Fable 5.1 \u003cnoreply@anthropic.com\u003e\nClaude-Session: https://claude.ai/code/session_01JFqd47wCGhruvq656QtQ7j",
+                           "priority":  "NORMAL",
+                           "createdAt":  "2026-11-02T06:21:03.037Z",
+                           "updatedAt":  "2026-11-02T06:26:00.689Z",
+                           "completedAt":  "2026-11-02T06:26:00.510Z",
+                           "expirationDate":  "2026-12-02T06:21:03.102Z",
+                           "isForIosSimulator":  false,
+                           "metrics":  {
+                                           "buildWaitTime":  5081,
+                                           "buildQueueTime":  20965,
+                                           "buildDuration":  271427
+                                       }
+                       }
+}

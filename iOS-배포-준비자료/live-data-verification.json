@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-10-29T13:30:50.730Z",
+  "project": "atzosfqrzsfrveympcfj.supabase.co",
+  "results": [
+    {
+      "label": "익명 patients: 임의 ID 조회에서 사용자 행 미노출",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "익명 schedules: 임의 ID 조회에서 사용자 행 미노출",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "익명 intake_records: 임의 ID 조회에서 사용자 행 미노출",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "익명 quick_check_results: 임의 ID 조회에서 사용자 행 미노출",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "익명 alarm_events: 임의 ID 조회에서 사용자 행 미노출",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "로그인 전 점검 RPC: 철분+갑상선약 규칙 응답",
+      "status": "PASS"
+    },
+    {
+      "label": "임시 계정 1: 이메일 가입/로그인",
+      "status": "PASS"
+    },
+    {
+      "label": "임시 계정 2: 이메일 가입/로그인",
+      "status": "PASS"
+    },
+    {
+      "label": "복약 일정 저장: 매일 repeat_days=[] 보존",
+      "status": "PASS"
+    },
+    {
+      "label": "복약 기록 upsert: 동일 슬롯 2회 응답 후 1행/최신 상태",
+      "status": "PASS"
+    },
+    {
+      "label": "점검 결과/알람 이벤트 저장",
+      "status": "PASS"
+    },
+    {
+      "label": "익명 patients: 존재하는 테스트 데이터 조회 차단",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "다른 계정의 patients 조회 차단",
+      "status": "PASS"
+    },
+    {
+      "label": "익명 schedules: 존재하는 테스트 데이터 조회 차단",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "다른 계정의 schedules 조회 차단",
+      "status": "PASS"
+    },
+    {
+      "label": "익명 intake_records: 존재하는 테스트 데이터 조회 차단",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "다른 계정의 intake_records 조회 차단",
+      "status": "PASS"
+    },
+    {
+      "label": "익명 quick_check_results: 존재하는 테스트 데이터 조회 차단",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "다른 계정의 quick_check_results 조회 차단",
+      "status": "PASS"
+    },
+    {
+      "label": "익명 alarm_events: 존재하는 테스트 데이터 조회 차단",
+      "status": "PASS",
+      "denied": true
+    },
+    {
+      "label": "다른 계정의 alarm_events 조회 차단",
+      "status": "PASS"
+    },
+    {
+      "label": "다른 계정의 환자 ID로 일정 쓰기 차단",
+      "status": "PASS"
+    },
+    {
+      "label": "계정 삭제 후 로그인 사용자 소멸/본인 데이터 접근 불가",
+      "status": "PASS",
+      "limitation": "직접 DB 관리자 조회 권한 없이 물리적 cascade 삭제와 RLS 비노출을 구별하지 못함"
+    },
+    {
+      "label": "임시 계정 2 정리 완료",
+      "status": "PASS"
+    }
+  ],
+  "passed": true
+}

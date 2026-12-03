@@ -1,0 +1,134 @@
+{
+  "checkedAt": "2026-10-30T09:58:35.227Z",
+  "build": "1.1.0 (1)",
+  "serverMutationsPerformed": false,
+  "checks": [
+    {
+      "names": [
+        "여드름약"
+      ],
+      "elapsedMs": 251,
+      "httpStatus": 200,
+      "resolved": [],
+      "unresolved": [
+        "여드름약"
+      ],
+      "findingCodes": []
+    },
+    {
+      "names": [
+        "철분",
+        "갑상선약"
+      ],
+      "elapsedMs": 51,
+      "httpStatus": 200,
+      "resolved": [
+        {
+          "via": "chip",
+          "input": "갑상선약",
+          "substance_ids": [
+            128
+          ]
+        },
+        {
+          "via": "chip",
+          "input": "철분",
+          "substance_ids": [
+            93
+          ]
+        }
+      ],
+      "unresolved": [],
+      "findingCodes": [
+        "iron_levothyroxine_absorption"
+      ]
+    }
+  ],
+  "authPublicSettings": {
+    "httpStatus": 200,
+    "appleProviderEnabled": true,
+    "emailProviderEnabled": true,
+    "emailAutoconfirm": true,
+    "limitation": "Allowed Apple client IDs/audiences are not exposed by this public endpoint."
+  },
+  "builtExpoConfiguration": {
+    "enabled": true,
+    "checkOnLaunch": "ALWAYS",
+    "url": "https://u.expo.dev/9a2d6e1c-8def-4482-a528-a843f9271eb0",
+    "channel": "production-ahnpharm"
+  },
+  "privacyManifests": [
+    {
+      "path": "ExpoApplication_privacy.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "ExpoConstants_privacy.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "ExpoFileSystem_privacy.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "ExpoNotifications_privacy.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "Frameworks\\ReactNativeDependencies.framework\\ReactNativeDependencies_boost.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "Frameworks\\ReactNativeDependencies.framework\\ReactNativeDependencies_folly.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "Frameworks\\ReactNativeDependencies.framework\\ReactNativeDependencies_glog.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "ReachabilitySwift.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "React-Core_privacy.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "React-cxxreact_privacy.bundle\\PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "collectedTypes": []
+    },
+    {
+      "path": "RNCAsyncStorage_resources.bundle\\PrivacyInfo.xcprivacy",
+      "trackingDomains": [],
+      "collectedTypes": []
+    }
+  ],
+  "privacyManifestLimitation": "Manifest declarations are not a complete runtime data-flow audit and do not replace App Privacy answers."
+}

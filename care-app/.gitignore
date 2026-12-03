@@ -49,3 +49,6 @@ build-*.apk
 sound-samples/
 
 *.apk
+
+# Local signing material. Never commit certificate passwords or private keys.
+credentials.json

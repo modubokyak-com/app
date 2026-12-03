@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-10-30T09:26:49.674Z",
+  "ascAppId": "6828423179",
+  "bundle": "com.ahnpharm.modubokyak",
+  "builds": [
+    {
+      "id": "31fc2876-e970-4bcf-a024-59a89b7377d1",
+      "buildNumber": "1",
+      "processingState": "VALID",
+      "uploadedDate": "2026-10-30T02:24:59-07:00",
+      "expired": false,
+      "version": "1.1.0"
+    }
+  ],
+  "appReviewSubmittedByThisTask": false,
+  "publishedByThisTask": false
+}

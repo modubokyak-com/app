@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-10-30T09:23:34.878Z",
+  "appStoreApiAccessVerified": true,
+  "ascAppId": "6828423179",
+  "bundle": "com.ahnpharm.modubokyak",
+  "sku": "MODUBOKYAK-IOS-001",
+  "appName": "모두의 복약",
+  "appleTeamIdFromVerifiedSigning": "8C8C8SZG55",
+  "keyId": "YT9XM8CUGF",
+  "issuerId": "fcb6e937-73cd-42fc-bafd-f8f6825df558",
+  "ipaSha256": "E72BE27DB9D6BE728568796E92D3F0D559662AD5AC16C193FE9790392F75C123",
+  "submissionProfile": "production-ahnpharm",
+  "privateKeyStoredOnlyInIgnoredLocalDirectory": true
+}

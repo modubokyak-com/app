@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-11-02T06:30:57.145Z",
+  "appId": "6828423179",
+  "bundle": "com.ahnpharm.modubokyak",
+  "appName": "모두의 복약",
+  "version": "1.1.0",
+  "state": "PREPARE_FOR_SUBMISSION",
+  "releaseType": "MANUAL",
+  "builds": [
+    {
+      "id": "4734fc60-fc6c-4946-88f8-673ed08f8fd4",
+      "build": "2",
+      "processingState": "VALID",
+      "expired": false
+    }
+  ],
+  "connectedBuild": {
+    "id": "4734fc60-fc6c-4946-88f8-673ed08f8fd4",
+    "build": "2"
+  },
+  "previousBuild": {
+    "id": "31fc2876-e970-4bcf-a024-59a89b7377d1",
+    "build": "1",
+    "processingState": "VALID",
+    "expired": false
+  },
+  "storeBuildChanged": false,
+  "appReviewSubmittedByThisTask": false,
+  "betaReviewSubmittedByThisTask": false,
+  "releasedByThisTask": false
+}

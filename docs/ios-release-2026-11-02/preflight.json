@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-02T06:22:17.306Z",
+  "appVersion": "1.1.0",
+  "build": "2",
+  "iosSupportsTablet": false,
+  "team": "8C8C8SZG55",
+  "bundle": "com.ahnpharm.modubokyak",
+  "ascAppId": "6828423179",
+  "tests": {
+    "suites": 53,
+    "passed": 504,
+    "failed": 0
+  },
+  "typecheckPassed": true,
+  "reviewSubmitted": false,
+  "published": false
+}

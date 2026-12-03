@@ -2,11 +2,11 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Alert } from "react-native";
 import { getPatientId } from "./storage";
 
-// 2026-10-19: 약 이름 검색·1분 점검·약 설명 조회의 동의창은 뺐다 — 자체 Supabase 서버(또는 약 이름 한 줄)만 가는 처리라
-// 방침 고지로 충분하고, 로그인 전 흐름에 동의창이 끼어 어색하다는 팀 의견(2026-10-16). 사진(OpenAI) 전송만 동의를 받는다.
-export type HealthTransferScope = "photo-ocr";
+// OpenAI로 전송하는 사진과 약 이름은 범위별로 명시 동의를 받는다.
+// 자체 Supabase 검색/1분 점검은 이 선택 기능의 AI 전송 동의와 구분한다.
+export type HealthTransferScope = "photo-ocr" | "drug-info";
 
-export const HEALTH_TRANSFER_CONSENT_VERSION = "2026-10-10.1";
+export const HEALTH_TRANSFER_CONSENT_VERSION = "2026-10-29.1";
 const KEY = "care.healthTransferConsent.v1";
 const ANONYMOUS_SUBJECT = "anonymous";
 
@@ -17,6 +17,17 @@ type ConsentStore = {
 };
 
 const DISCLOSURES: Record<HealthTransferScope, { title: string; message: string }> = {
+  "drug-info": {
+    title: "약 이름의 AI 전송 동의",
+    message: [
+      "전송 항목: 설명을 조회할 약 이름 (복용 중인 약에 관한 건강정보)",
+      "목적: AI가 약의 일반적인 설명을 생성",
+      "수신자: (주)안팜이 이용하는 Supabase Edge Function 및 OpenAI",
+      "",
+      "이름·이메일·복약 일정은 이 요청에 포함하지 않습니다.",
+      "동의하지 않으면 약 이름을 전송하지 않으며, 일정과 알람은 계속 이용할 수 있습니다.",
+    ].join("\n"),
+  },
   "photo-ocr": {
     title: "약 사진 전송 동의",
     message: [
@@ -30,6 +41,7 @@ const DISCLOSURES: Record<HealthTransferScope, { title: string; message: string 
 };
 
 let storageChain: Promise<unknown> = Promise.resolve();
+let consentGeneration = 0;
 const pendingPrompts = new Map<string, Promise<boolean>>();
 
 function locked<T>(work: () => Promise<T>): Promise<T> {
@@ -58,7 +70,7 @@ async function currentSubject(): Promise<string> {
 }
 
 // 남아 있는 동의 범위 목록 — 테스트와 문서가 참조한다.
-export const DISCLOSURE_SCOPES: Readonly<Record<HealthTransferScope, true>> = { "photo-ocr": true };
+export const DISCLOSURE_SCOPES: Readonly<Record<HealthTransferScope, true>> = { "photo-ocr": true, "drug-info": true };
 
 export function healthTransferDisclosure(scope: HealthTransferScope): { title: string; message: string } {
   return DISCLOSURES[scope];
@@ -73,11 +85,13 @@ export async function hasHealthTransferConsent(scope: HealthTransferScope, subje
 }
 
 export async function clearHealthTransferConsents(): Promise<void> {
+  consentGeneration += 1;
   await locked(() => AsyncStorage.removeItem(KEY));
 }
 
-async function rememberConsent(scope: HealthTransferScope, subject: string): Promise<void> {
-  await locked(async () => {
+async function rememberConsent(scope: HealthTransferScope, subject: string, generation: number): Promise<boolean> {
+  return locked(async () => {
+    if (generation !== consentGeneration || await currentSubject() !== subject) return false;
     const existing = parseStore(await AsyncStorage.getItem(KEY));
     const scopes = existing?.subject === subject ? existing.scopes : {};
     await AsyncStorage.setItem(KEY, JSON.stringify({
@@ -87,14 +101,18 @@ async function rememberConsent(scope: HealthTransferScope, subject: string): Pro
         [scope]: { version: HEALTH_TRANSFER_CONSENT_VERSION, agreedAt: new Date().toISOString() },
       },
     } satisfies ConsentStore));
+    return generation === consentGeneration && await currentSubject() === subject;
   });
 }
 
 export async function requestHealthTransferConsent(scope: HealthTransferScope): Promise<boolean> {
   const subject = await currentSubject();
-  if (await hasHealthTransferConsent(scope, subject)) return true;
+  const generation = consentGeneration;
+  if (await hasHealthTransferConsent(scope, subject)) {
+    return generation === consentGeneration && await currentSubject() === subject;
+  }
 
-  const promptKey = `${subject}:${scope}`;
+  const promptKey = `${generation}:${subject}:${scope}`;
   const existing = pendingPrompts.get(promptKey);
   if (existing) return existing;
 
@@ -110,7 +128,7 @@ export async function requestHealthTransferConsent(scope: HealthTransferScope): 
       { text: "동의하지 않음", style: "cancel", onPress: () => finish(false) },
       {
         text: "동의하고 계속",
-        onPress: () => { void rememberConsent(scope, subject).then(() => finish(true), () => finish(false)); },
+        onPress: () => { void rememberConsent(scope, subject, generation).then(finish, () => finish(false)); },
       },
     ], { cancelable: true, onDismiss: () => finish(false) });
   }).finally(() => pendingPrompts.delete(promptKey));

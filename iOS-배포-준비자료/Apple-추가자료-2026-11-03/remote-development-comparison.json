@@ -1,0 +1,16 @@
+﻿{
+    "checkedAt":  "2026-11-03T01:19:19.4901300Z",
+    "localHead":  "210a479c2430664fa562e2e1f7ea9becbf616882",
+    "remoteMain":  "0282644eabd0e431db2e4659754b9954de725fe9",
+    "changedPaths":  [
+                         "care-app/supabase/migrate-usage-retention.sql",
+                         "care-app/supabase/migrate-web-events.sql",
+                         "care-app/supabase/web-events-funnel.sql",
+                         "docs/data-spec.md"
+                     ],
+    "appSourceChangedPaths":  [
+
+                              ],
+    "workingTreeMerged":  false,
+    "serverApplied":  false
+}
